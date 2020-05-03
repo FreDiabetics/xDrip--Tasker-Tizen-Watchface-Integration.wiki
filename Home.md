@@ -1,10 +1,10 @@
 # Welcome to the xDrip--Tasker-Tizen-Watchface-Integration wiki!
 
 
+![myimg](https://github.com/wagnefrede/xDrip--Tasker-Tizen-Watchface-Integration/blob/master/Watchfaces/content/pictures/glucose_quarantine_4watches_preview_2-100.jpg)
 
 
-
-
+***
 
 
 
