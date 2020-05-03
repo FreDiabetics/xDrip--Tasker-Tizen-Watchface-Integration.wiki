@@ -13,7 +13,7 @@ Welcome to the xDrip--Tasker-Tizen-Watchface-Integration wiki!
 
 ***
 
-**Feel free to ask me for personal watchface designs or additional Support [contact](#contact) me by social media or e-mail .
+**Feel free to ask me for personal watchface designs or additional Support [contact](#contact) me by social media or e-mail.**
 
 
 #### **If you like my docs andf want to support me in future projects you can do this by my [PayPal.Me Account](paypal.me/diafreddy)**
