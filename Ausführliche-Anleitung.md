@@ -1,9 +1,12 @@
 # Diese Anleitung führt dich Stück für Stück durch das Setup:
 
- **-[Apps installieren](#apps-installieren)**
- **-[Watchmaker Companion](#watchmaker-companion)**
- **-[Berechtigungen](#berechtigungen)**
+ **-[01.Apps installieren](#apps-installieren)**
 
+ **-[02.Watchmaker Companion](#watchmaker-companion)**
+
+ **-[03.Berechtigungen](#berechtigungen)**
+
+ **-[04.Tasker](#tasker-projekt-importieren)
 
 
 
@@ -50,7 +53,7 @@ Nachdem alle Apps gedownloadet sind, muss Auto Apps geöffnet werden, um die pre
 
 
      
-### Watchmaker Companion 
+### 02.Watchmaker Companion 
 
 
 Damit das Watchface auf deiner Samsung Uhr angezeigt werden kann muss der Watchmaker Companion installiert werden.
@@ -70,7 +73,7 @@ Den Watchmaker Companion findest du im Galaxy Store
 
 
 
-## Berechtigungen
+## 03. Berechtigungen
 
 
 Nachdem alle Apps nun erfolgreich installiert wurden müssen diese
@@ -110,7 +113,7 @@ Für folgende Apps
 Alle benötigten Apps sind nun installiert und alle Einstellungen und Berechtigungen sind ebenfalls aktiviert.
 
 
- 
+ ## 04. Tasker Projekt importieren
 
 Unter der Beschreibung befindet sich ein grüner Button "Import" den drückt ihr, anschließend 
 öffnet sich Tasker und es erscheinen nacheinander 2-3 Meldungen die ihr mit "Yes/Ja" bestätigt.
