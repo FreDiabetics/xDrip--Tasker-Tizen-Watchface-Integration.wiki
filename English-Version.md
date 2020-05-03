@@ -12,18 +12,22 @@
 
 # 01. Install Apps
 
-**First the latest xDrip Nightly must be installed from [here (https://github.com/NightscoutFoundation/xDrip/releases)** 
+**First the latest xDrip Nightly must be installed from [here] (https://github.com/NightscoutFoundation/xDrip/releases)** 
     
     
 If the latest xDrip+nightly is installed and the local broadcast has not been activated before, you do this first. 
 In the **Inter-App Settings** menu, activate the switch for **Local Broadcast** and **xDrip Web Service**
 You also have to tick the boxes for **Send the displayed glucose value** and **Compatible Broadcasts**
 Now Tasker must still be entered as a receiver, unless this has already happened after the xDrip update.
-To do this, click on **Identify Reciever** and enter the following here: _Pay close attention to the spelling of each character must be copied exactly, otherwise Tasker will not get any values, separate the two recipients with a space not with the return key_
+To do this, click on **Identify Reciever** and enter the following. _-pay close attention to the spelling of each character, everything must be copied exactly, otherwise Tasker will not get any values, separate the two recipients with a space not with the return key_
 
-`net.dinglisch.android.tasker` und `net.dinglisch.android.taskerm`  
+`net.dinglisch.android.tasker` and `net.dinglisch.android.taskerm`  
 
 **The local broadcast is now activated and xDrip sends values to Tasker which Tasker can now receive.**
+
+
+
+
 
 ### Apps from the PlayStore 
 
