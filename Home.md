@@ -9,7 +9,7 @@ Welcome to the xDrip--Tasker-Tizen-Watchface-Integration wiki!
 
 **Check Sidebar - [2.1 Watchface Setup]https://github.com/wagnefrede/xDrip--Tasker-Tizen-Watchface-Integration/wiki/2.1-Watchface-Setup-(EN)) for english watchface setup only**
 
-**Check [Readme](https://github.com/wagnefrede/xDrip--Tasker-Tizen-Watchface-Integration) for basic information.
+**Check [Readme](https://github.com/wagnefrede/xDrip--Tasker-Tizen-Watchface-Integration) for basic information.**
 
 ***
 
