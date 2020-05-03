@@ -1,8 +1,8 @@
 # Diese Anleitung führt dich Stück für Stück durch das Setup:
 
- ****-[Apps installieren](#apps-installieren)
- ****-[Watchmaker Companion](#watchmaker-companion)
- ****-[Berechtigungen](#berechtigungen)
+ **-[Apps installieren](#apps-installieren)**
+ **-[Watchmaker Companion](#watchmaker-companion)**
+ **-[Berechtigungen](#berechtigungen)**
 
 
 
@@ -10,7 +10,7 @@
 
 # 01. Apps installieren
 
-****Zuerst muss die aktuellste xDrip Nightly installiert werden die gibts [hier](https://github.com/NightscoutFoundation/xDrip/releases)
+**Zuerst muss die aktuellste xDrip Nightly installiert werden die gibts [hier](https://github.com/NightscoutFoundation/xDrip/releases)**
 
 Wenn die aktuellste xDrip nightly installiert ist und der lokale Broadcast nicht vorher schon aktiviert wurde,
 machst du dies als erstes. Im Menü **Inter-App Einstellungen** aktivierst du den Schalter für **Lokaler Broadcast** und **xDrip Web-Dienst**
@@ -22,7 +22,7 @@ Dazu klickst du auf **Identifiziere Empfänger** und trägst hier folgendes ein:
 
 Wenn du gar keine Ahnung hast wie das alles aussehen muss dann [´Guckst du hier](https://imgur.com/gallery/Se9Psgp)
 
-****Der lokale Broadcast ist nun aktiviert und xDrip sendet Werte an Tasker die Tasker nun empfangen kann.
+**Der lokale Broadcast ist nun aktiviert und xDrip sendet Werte an Tasker die Tasker nun empfangen kann.**
 
 
 
@@ -33,7 +33,7 @@ Wenn du gar keine Ahnung hast wie das alles aussehen muss dann [´Guckst du hier
 ## Apps aus dem Playstore 
 
 
-****Bitte alle herunterladen und installieren
+**Bitte alle herunterladen und installieren**
 
 -    [Tasker](https://play.google.com/store/apps/details?id=net.dinglisch.android.taskerm&hl=de) ~ 3.59€ **einmalig**
 
@@ -50,10 +50,18 @@ Nachdem alle Apps gedownloadet sind, muss Auto Apps geöffnet werden, um die pre
 
 
      
-### Watchmaker Companion
+### Watchmaker Companion 
 
 
--  [Watchmaker Companion](http://apps.samsung.com/gear/appDetail.as?appId=slide.watchFrenzyw): 2.99€ 
+Damit das Watchface auf deiner Samsung Uhr angezeigt werden kann muss der Watchmaker Companion installiert werden.
+Dieser Companion ist nichts anderes als ein Watchface welches nach dem insztallieren ausgewählt wird um dann 
+die Watchfaces zu synchronisieren. Du kannst es ganz einfach über die Watchface Übersicht auf deiner Galaxy Watch auswählen
+Wichtig ist das es die aktuellste Version ist Watchmaker Companion V5.9.0 
+[Hier](https://watchmaker.haz.wiki/get_on_watch) findest du Infos über die Funktionen des Watchmaker Companions
+
+Den Watchmaker Companion findest du im Galaxy Store
+
+-  [Watchmaker Companion](http://apps.samsung.com/gear/appDetail.as?appId=slide.watchFrenzyw): 2.99€ **einmalig**
 
 
 
@@ -74,36 +82,35 @@ Einstellungen >Apps > Spezieller Zugriff.
 Hier sind mehrere Menüpunkte zu beachten.
 
 Wichtig sind folgende Punkte:
-- Akku-Verbrauch optimieren       -_Schalter für AutoTools, Watchmaker, Tasker deaktivieren_
-- Geräteadministrator-Apps         -_Schalter für Tasker aktivieren und bestätigen_
-- Am-Anfang anzeigen                -_Schalter für AutoTools, Tasker aktivieren_
-- Systemeinstellungen ändern         -_Schalter für AutoTools, Tasker aktivieren_
-- Apps beim Datensparen zulassen      -_Schalter für AutoTools, Watchmaker, Tasker aktivieren_
-- Zugriff auf Nutzungsdaten            -_Schalter für AutoTools, Tasker aktivieren_
+- Akku-Verbrauch optimieren       **-_Schalter für AutoTools, Watchmaker, Tasker deaktivieren_**
+- Geräteadministrator-Apps         **-_Schalter für Tasker aktivieren und bestätigen_**
+- Am-Anfang anzeigen                **-_Schalter für AutoTools, Tasker aktivieren_**
+- Systemeinstellungen ändern         **-_Schalter für AutoTools, Tasker aktivieren_**
+- Apps beim Datensparen zulassen      **-_Schalter für AutoTools, Watchmaker, Tasker aktivieren_**
+- Zugriff auf Nutzungsdaten            **-_Schalter für AutoTools, Tasker aktivieren_**
 
 Anschliessend muss Tasker noch als Eingabehilfe aktiviert werden.
 Das geht hier Einstellungen/Eingabehilfe/Installierte Dienste
 Hier muss Tasker aktiviert werden.
 
-Anschließend müssen noch die App spezifischen Berechtigungen aktiviert werden.
+Nun fehlen noch die App spezifischen Berechtigungen
 
-Das geht unter Einstellungen/Apps
+Dien findest du Einstellungen/Apps
 Hier einfach die zuvor installierten Apps suchen,
-anklicken und anschliessend Berechtigungen auswählen. 
+anklicken und anschliessend **Berechtigungen** auswählen. 
 Hier müssen alle Schalter aktiviert werden. 
-Das muss für folgende Apps gemacht werden: 
+Für folgende Apps 
 
-- AutoTools
-- Tasker
-- Watchmaker
-
-
-
-Alle benötigten Apps sind nun installiert und alle 
-Einstellungen und Berechtigungen sind ebenfalls aktiviert.
+**- AutoTools**
+**- Tasker
+**- Watchmaker
 
 
-      
+
+Alle benötigten Apps sind nun installiert und alle Einstellungen und Berechtigungen sind ebenfalls aktiviert.
+
+
+ 
 
 Unter der Beschreibung befindet sich ein grüner Button "Import" den drückt ihr, anschließend 
 öffnet sich Tasker und es erscheinen nacheinander 2-3 Meldungen die ihr mit "Yes/Ja" bestätigt.
