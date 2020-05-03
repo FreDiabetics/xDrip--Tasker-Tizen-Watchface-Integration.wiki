@@ -1,8 +1,8 @@
 # Diese Anleitung führt dich Stück für Stück durch das Setup:
 
- **-[Apps installieren](#apps-installieren)**
- **-[Watchmaker Companion](#watchmaker-companion)**
- **-[Berechtigungen](#berechtigungen)**
+ ****-[Apps installieren](#apps-installieren)
+ ****-[Watchmaker Companion](#watchmaker-companion)
+ ****-[Berechtigungen](#berechtigungen)
 
 
 
@@ -10,17 +10,30 @@
 
 # 01. Apps installieren
 
-**Zuerst muss die aktuellste xDrip Nightly installiert werden die gibts [hier](https://github.com/NightscoutFoundation/xDrip/releases)**
-    
-Danach muss der lokale Broadcast aktivieren werden,
-das geht in den Einstellungen im Menü "Inter-App Einstellungen" 
-[hier](https://imgur.com/gallery/Se9Psgp) ist zu sehen wie das geht. 
+****Zuerst muss die aktuellste xDrip Nightly installiert werden die gibts [hier](https://github.com/NightscoutFoundation/xDrip/releases)
+
+Wenn die aktuellste xDrip nightly installiert ist und der lokale Broadcast nicht vorher schon aktiviert wurde,
+machst du dies als erstes. Im Menü **Inter-App Einstellungen** aktivierst du den Schalter für **Lokaler Broadcast** und **xDrip Web-Dienst**
+Ausserdem setzt du Haken bei **Sende den angezeigten Glukosewert** und **Kompatible Broadcasts** 
+Jetzt muss Tasker noch als Reciever eingetragen werden, sofern dies nicht nach dem xDrip Update schon geschehen ist.
+Dazu klickst du auf **Identifiziere Empfänger** und trägst hier folgendes ein: _achte genau auf die schreibweise jedes Zeichen muss exakt kopiert werden ansonsten bekommt Tasker keine werte, trenne die beiden reciever mit einem Leerzeichen nicht mit der Return-Taste_
+
+`net.dinglisch.android.tasker` und `net.dinglisch.android.taskerm`
+
+Wenn du gar keine Ahnung hast wie das alles aussehen muss dann [´Guckst du hier](https://imgur.com/gallery/Se9Psgp)
+
+****Der lokale Broadcast ist nun aktiviert und xDrip sendet Werte an Tasker die Tasker nun empfangen kann.
+
+
+
+
+[hier](https://imgur.com/gallery/Se9Psgp) ist zu sehen wie das geht.
 
 
 ## Apps aus dem Playstore 
 
 
-**Bitte alle herunterladen und installieren.**
+****Bitte alle herunterladen und installieren
 
 -    [Tasker](https://play.google.com/store/apps/details?id=net.dinglisch.android.taskerm&hl=de) ~ 3.59€ **einmalig**
 
@@ -33,12 +46,14 @@ das geht in den Einstellungen im Menü "Inter-App Einstellungen"
 -    [Watchmaker Premium](https://play.google.com/store/apps/details?id=slide.watchFrenzy.premium) ~ 6.99€ **einmalig**
 
 
-Nachdem alle Apps gedownloadet sind, wird Auto Apps geöffnet, 
-hier kauft ihr jetzt die AutoTools Lizenz für 2.79€. 
+Nachdem alle Apps gedownloadet sind, muss Auto Apps geöffnet werden, um die premium lizenz von AutoTools zu erwerben. 
 
 
      
-     -Watchmaker Companion 2.99€ http://apps.samsung.com/gear/appDetail.as?appId=slide.watchFrenzyw
+### Watchmaker Companion
+
+
+-  [Watchmaker Companion](http://apps.samsung.com/gear/appDetail.as?appId=slide.watchFrenzyw): 2.99€ 
 
 
 
