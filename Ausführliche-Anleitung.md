@@ -1,11 +1,16 @@
+# Diese Anleitung führt dich Stück für Stück durch das Setup:
 
-DIESES WIKI ENSTEHT GERADE UND BEFINDET SICH NOCH IM AUFBAU IN DEN NÄCHSTEN TAGEN WERDEN WEITERE ÄNDERUNGEN VORGENOMMEN DANKE FÜR EUREN SUPPORT
+ **-[Apps installieren](#apps-installieren)**
+ **-[Watchmaker Companion](#watchmaker-companion)**
+ **-[Berechtigungen](#berechtigungen)**
 
 
-# Los gehts
 
 
-*Zuerst muss die aktuellste xDrip Nightly installiert werden die gibts [hier](https://github.com/NightscoutFoundation/xDrip/releases)**
+
+# 01. Apps installieren
+
+**Zuerst muss die aktuellste xDrip Nightly installiert werden die gibts [hier](https://github.com/NightscoutFoundation/xDrip/releases)**
     
 Danach muss der lokale Broadcast aktivieren werden,
 das geht in den Einstellungen im Menü "Inter-App Einstellungen" 
@@ -30,21 +35,19 @@ das geht in den Einstellungen im Menü "Inter-App Einstellungen"
 
 Nachdem alle Apps gedownloadet sind, wird Auto Apps geöffnet, 
 hier kauft ihr jetzt die AutoTools Lizenz für 2.79€. 
-Öffnet Tasker und AutoTools einmal und bestätigt bitte alle Berechtigungen nach denen geragt wird.
-Es wird auch eine Aufforderung zur Abschaltung der Akku-Optimierung angezeigt, meist aber erst wenn ihr die App über den Zurück button wieder beendet.
-Wenn ihr eine Smartwatch von Samsung benutzt dann braucht ihr zusätzlich noch eine dieser beiden Apps aus dem Galaxy Store.
+
+
      
      -Watchmaker Companion 2.99€ http://apps.samsung.com/gear/appDetail.as?appId=slide.watchFrenzyw
 
 
-## Android Wear
 
 
 
 
 
 
-## Permissions
+## Berechtigungen
 
 
 Nachdem alle Apps nun erfolgreich installiert wurden müssen diese
@@ -63,8 +66,9 @@ Wichtig sind folgende Punkte:
 - Apps beim Datensparen zulassen      -_Schalter für AutoTools, Watchmaker, Tasker aktivieren_
 - Zugriff auf Nutzungsdaten            -_Schalter für AutoTools, Tasker aktivieren_
 
-Alle auf diesem [Bild](https://imgur.com/a/IiniWvW) 
-gelb markierten Punkte sind wichtig und zu überprüfen
+Anschliessend muss Tasker noch als Eingabehilfe aktiviert werden.
+Das geht hier Einstellungen/Eingabehilfe/Installierte Dienste
+Hier muss Tasker aktiviert werden.
 
 Anschließend müssen noch die App spezifischen Berechtigungen aktiviert werden.
 
@@ -78,18 +82,16 @@ Das muss für folgende Apps gemacht werden:
 - Tasker
 - Watchmaker
 
-Öffnet nun AutoTools und Tasker einmal und bestätigt alle Fragen nach Berechtigungen die angezeigt werden, 
-auch solltet ihr die benachrichtigung im nicht stören modus aktzeptieren, sonst kann weder Tasker, 
-AutoTools oder Watchmaker richgit arbeiten wenn ihr diesen eingeschaltet habt. 
-Ihr habt zwar im Vorfeld schon alle Berechtigungen aktiviert es kann trotzdem sein das euch die Meldungen angezeigt werden.
 
-Die Apps sind nun alle installiert und ihr könnt das Tasker Projekt von mir importieren.
 
-Klickt auf den folgenden Link, ihr werdet in euren Browser auf die Taskernet Seite weitergeleitet.
+Alle benötigten Apps sind nun installiert und alle 
+Einstellungen und Berechtigungen sind ebenfalls aktiviert.
 
-     https://taskernet.com/shares/?user=AS35m8mlt5xx0ME%2BtNTXK6rFnQPs1RUb38m9tui3GLZpydqGl3C7iL1YYOsaI8lQbmAxMf%2B4&id=Project%3AxDrip%2B+Watchmaker+Project 
 
-Unter der Beschreibung befindet sich ein grüner Button "Import" den drückt ihr, anschließend öffnet sich Tasker und es erscheinen nacheinander 2-3 Meldungen die ihr mit "Yes/Ja" bestätigt.
+      
+
+Unter der Beschreibung befindet sich ein grüner Button "Import" den drückt ihr, anschließend 
+öffnet sich Tasker und es erscheinen nacheinander 2-3 Meldungen die ihr mit "Yes/Ja" bestätigt.
 Nun erscheint unten neben dem kleinen Häuschen ein xDrip Icon. Das ist das Zeichen dafür das alles hingehauen hat. 
 
 Hier seht ihr wo wie ihr den Lokalen Broadcast aktiviert damit xDrip die Werte für Tasker verfügbar macht, sehr wichtig!! sonst läuft nix!
@@ -112,36 +114,31 @@ Oder ihr sucht es in meinem Watchmaker Profil. Alle bisher erstellten Watchfaces
 # English
 
 
-    **What you need: xDrip, Watchmaker, Tasker, AutoTools**
 
-    **The watch faces can be found here:** 
-
-    **https://getwatchmaker.com/user/Bkd6tbYxr** 
-
-at the moment only the watch faces work: xDrip Diabadass mg / dl / mmol / l, xDrip Sugar Guardian mg / dl / mmol / l and xDrip Glucose Graph mg / dl / mmol / l
-All others will be adapted to this new manual in the next few weeks and will then also be available.
-
-    **Please install the latest xdrip nightly from here:** 
-    https://github.com/NightscoutFoundation/xDrip/releases
+    **Please install the latest xdrip nightly from [here](https://github.com/NightscoutFoundation/xDrip/releases)** 
+    
     
 Then you have to activate the local broadcast. This is done in the settings in the "Inter-App Settings" menu.
 here you see exactly what you have to do so that xDrip makes the values available for Tasker, very important !! otherwise nothing works!
 xDrip local broadcast: 
 
-    **https://imgur.com/gallery/Se9Psgp**
+    
 
 
-### Apps from the playstore ~ Please download and install them all.
+### Apps from the playstore ~ 
 
-    **-Tasker 3.59 € https://play.google.com/store/apps/details?id=net.dinglisch.android.taskerm&hl=de**
 
-    **-AutoTools € 1.79 (only to be purchased via the AutoApps app, must be purchased) https://play.google.com/store/apps/details?id=com.joaomgcd.autotools**
+ **Please download and install them all.**
 
-    **-AutoApps https://play.google.com/store/apps/details?id=com.joaomgcd.autoappshub**
+-    [Tasker](https://play.google.com/store/apps/details?id=net.dinglisch.android.taskerm&hl=de) ~ 3.59€ **one-time payment**
 
-    **-Watchmaker https://play.google.com/store/apps/details?id=slide.watchFrenzy**
+-    [AutoApps](https://play.google.com/store/apps/details?id=com.joaomgcd.autoappshub)
 
-    **-Watchmaker Premium 6.99 € https://play.google.com/store/apps/details?id=slide.watchFrenzy.premium**
+-    [AutoTools](https://play.google.com/store/apps/details?id=com.joaomgcd.autotools) (Buy Premium only in AutoApps) ~ 2,79€ **one-time payment**
+
+-    [Watchmaker](https://play.google.com/store/apps/details?id=slide.watchFrenzy)
+
+-    [Watchmaker Premium](https://play.google.com/store/apps/details?id=slide.watchFrenzy.premium) ~ 6.99€ **one-time payment**
 
 After you have downloaded all the apps, the first thing you do is open AutoApps. This app is there to purchase the full versions of Tasker’s plugins. You can now run the AutoTools license for € 1.79. If the purchase has been successfully completed, you can tell that the AutoTools is no longer grayed out but is now shown in color.
 
