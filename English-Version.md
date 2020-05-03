@@ -1,21 +1,34 @@
-# English Version
+# These instructions will guide you through the setup step by step:
 
+ **-[01.Install Apps](#install-apps)**
 
+ **-[02.Watchmaker Companion](#watchmaker-companion)**
 
-    **Please install the latest xdrip nightly from [here](https://github.com/NightscoutFoundation/xDrip/releases)** 
+ **-[03.Permissions](#Permissions)**
+
+ **-[04.Tasker](#import-tasker-project)**
+
+ 
+
+# 01. Install Apps
+
+**First the latest xDrip Nightly must be installed from [here (https://github.com/NightscoutFoundation/xDrip/releases)** 
     
     
-Then you have to activate the local broadcast. This is done in the settings in the "Inter-App Settings" menu.
-here you see exactly what you have to do so that xDrip makes the values available for Tasker, very important !! otherwise nothing works!
-xDrip local broadcast: 
+If the latest xDrip+nightly is installed and the local broadcast has not been activated before, you do this first. 
+In the **Inter-App Settings** menu, activate the switch for **Local Broadcast** and **xDrip Web Service**
+You also have to tick the boxes for **Send the displayed glucose value** and **Compatible Broadcasts**
+Now Tasker must still be entered as a receiver, unless this has already happened after the xDrip update.
+To do this, click on **Identify Reciever** and enter the following here: _Pay close attention to the spelling of each character must be copied exactly, otherwise Tasker will not get any values, separate the two recipients with a space not with the return key_
 
-    
+`net.dinglisch.android.tasker` und `net.dinglisch.android.taskerm`  
+
+**The local broadcast is now activated and xDrip sends values to Tasker which Tasker can now receive.**
+
+### Apps from the PlayStore 
 
 
-### Apps from the playstore ~ 
-
-
- **Please download and install them all.**
+**Please download and install them all**
 
 -    [Tasker](https://play.google.com/store/apps/details?id=net.dinglisch.android.taskerm&hl=de) ~ 3.59€ **one-time payment**
 
@@ -26,6 +39,7 @@ xDrip local broadcast:
 -    [Watchmaker](https://play.google.com/store/apps/details?id=slide.watchFrenzy)
 
 -    [Watchmaker Premium](https://play.google.com/store/apps/details?id=slide.watchFrenzy.premium) ~ 6.99€ **one-time payment**
+
 
 After you have downloaded all the apps, the first thing you do is open AutoApps. This app is there to purchase the full versions of Tasker’s plugins. You can now run the AutoTools license for € 1.79. If the purchase has been successfully completed, you can tell that the AutoTools is no longer grayed out but is now shown in color.
 
