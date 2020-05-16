@@ -14,7 +14,7 @@
 
 **Check Sidebar - [2.1 Watchface Setup](https://github.com/wagnefrede/xDrip--Tasker-Tizen-Watchface-Integration/wiki/2.1-Watchface-Setup-(EN)) for english watchface setup only**
 
-**Check [Readme](https://github.com/wagnefrede/xDrip--Tasker-Tizen-Watchface-Integration) for basic information.**
+**Check [Readme](https://github.com/wagnefrede/xDrip--Tasker-Tizen-Watchface-Integration) for basic information about the [xDrip Glucose Quarantine Watchface](https://getwatchmaker.com/watch/sSJp9UdotU) it gives you a review about the basics and the power of my watchfaces. It`s the most functional watchface of all.**
 
 ***
 
