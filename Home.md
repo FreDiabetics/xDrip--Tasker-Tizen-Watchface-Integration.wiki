@@ -1,7 +1,7 @@
 # Welcome to the xDrip--Tasker-Tizen-Watchface-Integration wiki!
 
 
-![myimg](https://github.com/wagnefrede/xDrip--Tasker-Tizen-Watchface-Integration/blob/master/Watchfaces/content/pictures/xDrip%20Watchface%20MockUp-100.jpg)
+![myimg](https://github.com/wagnefrede/xDrip--Tasker-Tizen-Watchface-Integration/blob/master/Watchfaces/content/pictures/mockup/xDrip%20Watchface%20MockUp-100.jpg)
 ***
 
 
