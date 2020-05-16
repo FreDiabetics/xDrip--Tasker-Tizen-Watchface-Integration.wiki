@@ -1,12 +1,8 @@
 # Welcome to the xDrip--Tasker-Tizen-Watchface-Integration wiki!
 
 
-![myimg](https://github.com/wagnefrede/xDrip--Tasker-Tizen-Watchface-Integration/blob/master/Watchfaces/content/pictures/glucose_quarantine_4watches_preview_2-100.jpg)
-
-
+![myimg](https://github.com/wagnefrede/xDrip--Tasker-Tizen-Watchface-Integration/blob/master/Watchfaces/content/pictures/xDrip%20Watchface%20MockUp-100.jpg)
 ***
-
-
 
 
 
@@ -22,7 +18,7 @@
 
 ***
 
-**Feel free to ask me for personal watchface designs or additional Support [contact](#contact) me by social media or e-mail.**
+**Feel free to ask me for personal watchface designs or additional Support [contact](#contact) me by [social media]( or [e-mail](typ1.diafreddy@gmail.com).**
 
 **I would love to hear your reviews about this wiki please let me know if you have any issues**
 
