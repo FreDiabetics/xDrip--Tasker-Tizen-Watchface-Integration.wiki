@@ -6,13 +6,18 @@
 
 
 
-**Check Sidebar - [1.0 Apps & Settings](https://github.com/wagnefrede/xDrip--Tasker-Tizen-Watchface-Integration/wiki/1.0-Apps-&-Settings-(DE)) for german instructions** 
+**Check Sidebar - [1.0 Apps & Settings (DE)](https://github.com/wagnefrede/xDrip--Tasker-Tizen-Watchface-Integration/wiki/1.0-Apps-&-Settings-(DE)) for german instructions** 
 
-**Check Sidebar - [1.1 Apps & Settings](https://github.com/wagnefrede/xDrip--Tasker-Tizen-Watchface-Integration/wiki/1.1-Apps-&-Settings-(EN)) for english instrcutions**
+**Check Sidebar - [1.1 Apps & Settings (EN)](https://github.com/wagnefrede/xDrip--Tasker-Tizen-Watchface-Integration/wiki/1.1-Apps-&-Settings-(EN)) for english instrcutions**
 
-**Check Sidebar - [2.0 Watchface Setup](https://github.com/wagnefrede/xDrip--Tasker-Tizen-Watchface-Integration/wiki/2.0-Watchface-Setup-(DE)) for german watchface setup only**
+**Check Sidebar - [2.0 Watchface Setup (DE)](https://github.com/wagnefrede/xDrip--Tasker-Tizen-Watchface-Integration/wiki/2.0-Watchface-Setup-(DE)) for german watchface setup only**
 
-**Check Sidebar - [2.1 Watchface Setup](https://github.com/wagnefrede/xDrip--Tasker-Tizen-Watchface-Integration/wiki/2.1-Watchface-Setup-(EN)) for english watchface setup only**
+**Check Sidebar - [2.1 Watchface Setup (EN)](https://github.com/wagnefrede/xDrip--Tasker-Tizen-Watchface-Integration/wiki/2.1-Watchface-Setup-(EN)) for english watchface setup only**
+
+**Check Sidebar - [3.0 Update Tasker Project (DE)](https://github.com/wagnefrede/xDrip--Tasker-Tizen-Watchface-Integration/wiki/3.0-Update-Tasker-Project-%5BDE%5D) for updating the xDrip+ Watchmaker Tasker Project only**
+
+**Check Sidebar - [3.1 Update Tasker Project (EN)](https://github.com/wagnefrede/xDrip--Tasker-Tizen-Watchface-Integration/wiki/3.1-Update-Tasker-Project-(EN)) for updating the xDrip+ Watchmaker Tasker Project only**
+
 
 **Check [Readme](https://github.com/wagnefrede/xDrip--Tasker-Tizen-Watchface-Integration) for basic information about the [xDrip Glucose Quarantine Watchface](https://getwatchmaker.com/watch/sSJp9UdotU) it gives you a review about the basics and the power of my watchfaces. It`s the most functional watchface of all.**
 
