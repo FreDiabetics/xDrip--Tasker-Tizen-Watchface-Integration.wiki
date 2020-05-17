@@ -25,5 +25,7 @@
 #### **[Facebook](https://www.facebook.com/FREDERIKWAGNER311991)**
 #### **[![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=7BVRLERC9NBYA&source=url)**
 #### **Feel free to ask me for personal watchface designs or additional Support**
-#### **I would love to hear your reviews about this wiki please let me know if you have any issues**
+#### **I would love to hear your reviews about this wiki**
+#### **If you have any watchface dependings issues or questions please check the [Issues](https://github.com/wagnefrede/xDrip--Tasker-Tizen-Watchface-Integration/issues) for informations. Check the open and also the closed issues if there is something similar
+to your issue. If you can't find anything please open a new issue. I will care about your needs immediatly. I always try to get anything solved to keep this project working and alive for anyone.**
 #### **If you find my project useful, I will appreciate if you donate me few bucks for further development or buy me a glass of beer or wine 🍷. Thanks for your support**
