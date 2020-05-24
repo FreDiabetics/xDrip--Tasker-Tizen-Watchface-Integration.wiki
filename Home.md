@@ -16,16 +16,16 @@
 **Check Sidebar - [3.1 Update Tasker Project (EN)](https://github.com/wagnefrede/xDrip--Tasker-Tizen-Watchface-Integration/wiki/3.1-Update-Tasker-Project-(EN)) for updating the xDrip+ Watchmaker Tasker Project only**
 
 
-**Check [Readme](https://github.com/wagnefrede/xDrip--Tasker-Tizen-Watchface-Integration) for basic information about the [xDrip Glucose Quarantine Watchface](https://getwatchmaker.com/watch/sSJp9UdotU) it gives you a review about the basics and the power of my watchfaces. It`s the most functional watchface of all.**
+**Check [Readme](https://github.com/wagnefrede/xDrip--Tasker-Tizen-Watchface-Integration) for basic information about the [xDrip Glucose Quarantine Watchface](https://getwatchmaker.com/watch/sSJp9UdotU) it shows a preview with the basics my watchfaces. It`s the most functional watchface of all.**
 
 ***
 
 ###  **Contact:**
 
-#### **[G-Mail](<typ1.diafreddy@gmail.com>)**
-#### **[Facebook](https://www.facebook.com/FREDERIKWAGNER311991)**
+**[G-Mail](<typ1.diafreddy@gmail.com>)**
+**[Facebook](https://www.facebook.com/FREDERIKWAGNER311991)**
 
-#### **Feel free to ask me for personal watchface designs or additional Support**
+**Feel free to ask me for personal watchface designs or additional Support**
 
 **If you have any watchface depending issues or questions please check the [Issues](https://github.com/wagnefrede/xDrip--Tasker-Tizen-Watchface-Integration/issues) for informations. Check the open and also the closed issues if there is something similar to your issue. If you can't find anything please open a new issue. I will care about your needs immediatly. I always try to get anything solved to keep this project working and alive for anyone.**
 
