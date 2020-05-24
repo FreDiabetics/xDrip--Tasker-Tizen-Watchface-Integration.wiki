@@ -6,11 +6,10 @@ Wie das geht möchte ich dir hier kurz erklären
 
 ![myimg](https://github.com/FreDiabetics/xDrip--Tasker-Tizen-Watchface-Integration/blob/master/Watchfaces/content/pictures/screenhots%20for%20setup/beta_de.png)
 
-
 - Nun wirst du als Beta-Tester verifiziert, dies dauert einen kurzen Moment. Scroll wieder hoch und warte bis der Vorgang abgeschlossen ist. (Es kann sein das du die Seite einmal neu laden musst damit das Beta-Update zum Download bereit ist)
 
 ![myimg](https://github.com/FreDiabetics/xDrip--Tasker-Tizen-Watchface-Integration/blob/master/Watchfaces/content/pictures/screenhots%20for%20setup/beta_join_de.png)
 
-- Ein paar Minuten später ist der Vorgang abgeschlossen und du bist ab sofort Watchmaker Beta-Tester Du kannst du das aktuelle Beta-Update downloaden
+- Ein paar Minuten später ist der Vorgang abgeschlossen und du bist ab sofort Watchmaker Beta-Tester Du kannst nun das aktuelle Beta-Update downloaden, indem du oben auf **Aktualisieren** klickst
 
 ![myimg](https://github.com/FreDiabetics/xDrip--Tasker-Tizen-Watchface-Integration/blob/master/Watchfaces/content/pictures/screenhots%20for%20setup/beta_access_granted_de.png)
