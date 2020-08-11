@@ -1,6 +1,6 @@
 # Welcome to the xDrip+-Tizen Watchface wiki!
 
-![myimg](https://github.com/wagnefrede/xDrip--Tasker-Tizen-Watchface-Integration/blob/master/Watchfaces/content/pictures/mockup/xDrip%20Watchface%20MockUp-100.jpg)
+![myimg](https://github.com/FreDiabetics/xDrip--Tasker-Tizen-Watchface-Integration/blob/master/Watchfaces/content/pictures/mockup/Element%207.png)
 ***
 
 **Check Sidebar - [1.0 Apps & Settings (DE)](https://github.com/wagnefrede/xDrip--Tasker-Tizen-Watchface-Integration/wiki/1.0-Apps-&-Settings-(DE)) for german instructions** 
